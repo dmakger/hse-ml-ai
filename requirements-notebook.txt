@@ -1,0 +1,8 @@
+-r requirements.txt
+matplotlib==3.9.4
+seaborn==0.13.2
+ydata-profiling==4.16.1
+setuptools==80.9.0
+ipykernel
+nbclient
+nbformat
